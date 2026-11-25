@@ -7,15 +7,16 @@ server-side, so no local Docker is required.
 
 The files here are an unmodified copy of the upstream skill at
 [cloudishai/skills](https://github.com/cloudishai/skills/tree/main/skills/cloudish)
-(version 0.1.6, MIT, see `LICENSE`). `SKILL.md` holds the workflow and API
+(version 0.1.9, MIT, see `LICENSE`). `SKILL.md` holds the workflow and API
 reference; the agent reads the other files only when it needs them:
-`container.md`, `instances.md`, `replicas.md`, `credits.md` and `changelog.md`.
+`container.md`, `instances.md`, `replicas.md`, `credits.md`, `minting.md` and
+`changelog.md`.
 
 ## Install
 
 ```bash
 mkdir -p ~/.claude/skills/cloudish
-cp SKILL.md changelog.md container.md credits.md instances.md replicas.md ~/.claude/skills/cloudish/
+cp SKILL.md changelog.md container.md credits.md instances.md replicas.md minting.md ~/.claude/skills/cloudish/
 ```
 
 Or install it as a Claude Code plugin:

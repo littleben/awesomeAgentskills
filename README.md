@@ -183,7 +183,7 @@ Deploys a Dockerfile, source folder, or container image to Cloudish and reports 
 - Server-side builds from a Dockerfile, source folder, or image
 - Persistent volumes and encrypted secrets
 - Agent-created API key that a person can claim later, with spending capped by prepaid credits
-- Keeps keys in a gitignored `.env` and asks before spending beyond the request
+- Reuses an existing API key instead of minting another, never prints it, and asks before spending beyond the request
 - Reads build and runtime logs on failure instead of reporting success it hasn't seen
 
 **Tech Stack:** Docker, Cloudish API
