@@ -170,6 +170,30 @@ Automates GitHub repository creation and Vercel deployment for Next.js websites.
 
 ---
 
+### Development Workflow & Quality
+
+Skills for how the work itself gets planned, checked and handed over.
+
+#### [Prove It](./prove-it)
+
+Makes the agent run the smallest real check and show the evidence before it claims work is done, fixed or passing.
+
+**Use when:**
+- About to say work is done or a bug is fixed
+- Committing or opening a pull request
+- The user asks "did you actually test it?"
+
+**Features:**
+- One-sentence claim, smallest check that could prove it wrong, evidence shown
+- Scope stated plainly, unverified parts named instead of hidden
+- Works for code, builds, visual changes, refactors, docs and data
+
+**Tech Stack:** Any coding agent with shell access
+
+[View Skill →](./prove-it)
+
+---
+
 ## How to Use Skills
 
 ### In Claude Code

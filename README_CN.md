@@ -170,6 +170,30 @@ Shipany AI 驱动的 SaaS 脚手架框架完整文档参考。
 
 ---
 
+### 开发工作流与质量
+
+关于工作本身如何规划、检查和交付的 Skills。
+
+#### [Prove It](./prove-it)
+
+让 Agent 在声称工作已完成、已修复或已通过之前，先运行最小的真实检查并给出证据。
+
+**Use when:**
+- 准备说工作已完成或 bug 已修复
+- 提交代码或创建 Pull Request
+- 用户问“你真的测试过吗？”
+
+**Features:**
+- 一句话说清主张、能证伪的最小检查、展示证据
+- 如实说明检查范围，未验证的部分明确写出而不是藏起来
+- 适用于代码、构建、视觉改动、重构、文档和数据
+
+**Tech Stack:** Any coding agent with shell access
+
+[View Skill →](./prove-it)
+
+---
+
 ## 如何使用 Skills
 
 ### 在 Claude Code 中使用
