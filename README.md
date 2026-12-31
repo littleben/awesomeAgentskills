@@ -170,6 +170,14 @@ Automates GitHub repository creation and Vercel deployment for Next.js websites.
 
 ---
 
+### Testing & QA
+
+#### [Job Feed Pagination](./job-feed-pagination)
+
+Check a job board for duplicate IDs, repeated cursors and early stops. Includes a Node.js example that uses a free sample without credentials.
+
+---
+
 ## How to Use Skills
 
 ### In Claude Code
